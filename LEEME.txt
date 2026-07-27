@@ -1,0 +1,9 @@
+INSTRUCCIONES DE USO
+
+1. Este HTML ya no contiene imágenes Base64.
+2. Mantenga el archivo HTML y las cuatro imágenes en la misma carpeta para previsualizarlo localmente.
+3. Para enviarlo como mailing, sustituya las rutas de imagen por:
+   - URLs HTTPS públicas, o
+   - referencias CID si su plataforma de envío admite imágenes adjuntas.
+4. No envíe únicamente el archivo HTML con rutas locales: los destinatarios no podrán cargar las imágenes desde su ordenador.
+5. El diseño utiliza tablas HTML y estilos inline para mejorar la compatibilidad con Outlook, Gmail y Apple Mail.
